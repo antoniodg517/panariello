@@ -1,0 +1,15 @@
+# dipendenze e build
+node_modules
+dist
+
+# Vercel
+.vercel
+
+# variabili d'ambiente
+.env
+.env.*
+!.env.example
+
+# sistema
+.DS_Store
+*.log
